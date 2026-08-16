@@ -1,0 +1,25 @@
+# Environment variables / secrets
+.env
+*.env
+
+# Python virtual environment
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Uploaded user files
+backend/uploads/
+
+# Node dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+
+# VS Code settings
+.vscode/
